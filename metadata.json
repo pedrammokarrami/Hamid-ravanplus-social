@@ -1,0 +1,6 @@
+{
+  "name": "MINDVERSE",
+  "description": "A New Universe for Human Connection & Mental Wellness — immersive social wellness, psychology education, communities, and 3D meditation sanctuaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
